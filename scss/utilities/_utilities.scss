@@ -1,0 +1,21 @@
+@use '../tokens' as *;
+
+// Single-purpose classes. They come after composition, so a utility gap
+// overrides the composition default (e.g. [ stack ] [ gap-s ]).
+.gap-s {
+  gap: $space-s;
+}
+
+.text-s {
+  font-size: 1rem; // 16px
+  font-weight: $regular;
+  line-height: 1.25;
+}
+
+.text-accent {
+  color: $cyan-400;
+}
+
+.font-semibold {
+  font-weight: $semibold;
+}

@@ -1,0 +1,10 @@
+@use '../tokens' as *;
+
+// Two groups pushed to opposite ends; they stack if there is no room
+.repel {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: $space-xs $space-s;
+}

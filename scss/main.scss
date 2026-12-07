@@ -1,1 +1,12 @@
-// CUBE CSS entry: global → composition → utilities → blocks.
+// CUBE CSS: the @use order is the cascade order.
+// Global styles do most of the work, composition lays things out,
+// utilities apply single tokens, blocks hold what is left for each component.
+@use 'global/fonts';
+@use 'global/reset';
+@use 'global/global';
+@use 'composition/stack';
+@use 'composition/cluster';
+@use 'composition/repel';
+@use 'utilities/utilities';
+@use 'blocks/card';
+@use 'blocks/attribution';

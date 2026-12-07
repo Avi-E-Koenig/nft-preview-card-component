@@ -1,33 +1,68 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="NFT preview card: the Equilibrium #3429 collection piece with its price, time left and creator. A Frontend Mentor challenge solution."
+    />
 
-  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
-  
-  <title>Frontend Mentor | NFT preview card component</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png" />
+    <link
+      rel="preload"
+      href="./fonts/outfit-latin-wght-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="./build/css/main.css" />
 
-  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
-  <style>
-    .attribution { font-size: 0.6875rem; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
-  </style>
-</head>
-<body>
+    <title>Frontend Mentor | NFT preview card component</title>
+  </head>
+  <body>
+    <main>
+      <article class="[ card ] [ stack ]">
+        <a class="card__media" href="#">
+          <img
+            src="./images/image-equilibrium.jpg"
+            alt="View Equilibrium #3429"
+            width="604"
+            height="604"
+          />
+        </a>
 
-  Equilibrium #3429
+        <div class="[ stack ] [ gap-s ]">
+          <h1 class="card__title"><a href="#">Equilibrium #3429</a></h1>
+          <p>Our Equilibrium collection promotes balance and calm.</p>
+        </div>
 
-  Our Equilibrium collection promotes balance and calm.
+        <div class="[ repel ] [ text-s ]">
+          <p class="[ cluster ] [ text-accent font-semibold ]">
+            <img src="./images/icon-ethereum.svg" alt="" width="11" height="18" />
+            0.041 ETH
+          </p>
+          <p class="cluster">
+            <img src="./images/icon-clock.svg" alt="" width="17" height="17" />
+            3 days left
+          </p>
+        </div>
 
-  0.041 ETH
-  3 days left
-  
-  Creation of Jules Wyvern
+        <hr class="card__divider" />
 
-  <footer class="attribution">
-    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
-    Coded by <a href="#">Your Name Here</a>.
-  </footer>
-</body>
+        <p class="[ card__creator ] [ cluster ] [ gap-s text-s ]">
+          <img class="card__avatar" src="./images/image-avatar.png" alt="" width="33" height="33" />
+          <span>Creation of <a href="#">Jules Wyvern</a></span>
+        </p>
+      </article>
+    </main>
+
+    <footer class="attribution">
+      <p>
+        Challenge by
+        <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. Coded by
+        <a href="https://github.com/Avi-E-Koenig">Avi Koenig</a>.
+      </p>
+    </footer>
+  </body>
 </html>

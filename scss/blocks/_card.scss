@@ -1,0 +1,33 @@
+@use '../tokens' as *;
+
+// Only what global, composition and utilities don't already cover
+.card {
+  width: 100%;
+  max-width: 21.875rem; // 350px
+  margin-inline: auto;
+  padding: $space-m;
+  border-radius: $radius-m;
+  background-color: $blue-900;
+  box-shadow: 0 25px 25px rgb(0 0 0 / 10%);
+}
+
+.card__media {
+  border-radius: $radius-s;
+  overflow: hidden;
+}
+
+.card__divider {
+  border: 0;
+  border-top: 1px solid $blue-800;
+}
+
+.card__creator a {
+  margin-inline-start: 0.25rem; // with the word space, the designed 8px gap
+  color: $white;
+}
+
+// The design's avatar has a thin white ring; the starter PNG doesn't
+.card__avatar {
+  border: 1px solid $white;
+  border-radius: 50%;
+}

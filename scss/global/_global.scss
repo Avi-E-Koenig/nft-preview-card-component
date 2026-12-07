@@ -1,0 +1,35 @@
+@use '../tokens' as *;
+
+// Most of the card's look comes from here: font, colours and text sizes
+body {
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem 0.75rem 0; // 12px side gutters keep the 350px card on a 375px screen
+  font-family: $font;
+  font-size: 1.125rem; // 18px description text
+  font-weight: $light;
+  line-height: calc(26 / 18);
+  color: $blue-500;
+  background-color: $blue-950;
+}
+
+// Empty spacer that balances the footer: both grow equally,
+// so <main> is centred in the viewport. On short screens it collapses to 0.
+body::before {
+  content: '';
+  flex: 1 0 0;
+}
+
+h1 {
+  font-size: 1.375rem; // 22px
+  font-weight: $semibold;
+  line-height: normal;
+  color: $white;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}

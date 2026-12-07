@@ -1,0 +1,20 @@
+// Design tokens from the Figma file (variables panel + style-guide.md)
+$blue-950: #0d192c; // page background
+$blue-900: #15263f; // card
+$blue-800: #2e405a; // divider
+$blue-500: #8bacd9; // body text
+$cyan-400: #00fff8; // accent: price, hover
+$white: #fff;
+
+$font: 'Outfit', sans-serif;
+$light: 300;
+$regular: 400;
+$semibold: 600;
+
+// Figma spacing variables 100 / 200 / 300
+$space-xs: 0.5rem; // 8px
+$space-s: 1rem; // 16px
+$space-m: 1.5rem; // 24px
+
+$radius-s: 0.5rem; // 8px, image
+$radius-m: 0.9375rem; // 15px, card

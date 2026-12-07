@@ -1,0 +1,8 @@
+@use '../tokens' as *;
+
+// Vertical flow with one even gap (Every Layout's Stack, using gap)
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: $space-m;
+}
