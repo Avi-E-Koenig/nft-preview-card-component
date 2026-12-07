@@ -1,3 +1,4 @@
+@use 'sass:color';
 @use '../tokens' as *;
 
 // Only what global, composition and utilities don't already cover
@@ -12,8 +13,60 @@
 }
 
 .card__media {
+  position: relative;
   border-radius: $radius-s;
   overflow: hidden;
+
+  // More room for the focus ring around the image than around text links
+  &:focus-visible {
+    outline-offset: 4px;
+    border-radius: $radius-s;
+  }
+
+  // Hover/focus overlay: cyan at 50% plus the eye icon at full strength,
+  // so they are two layers rather than one faded layer
+  &::before,
+  &::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+  }
+
+  &::before {
+    background-color: color.change($cyan-400, $alpha: 0.5);
+  }
+
+  &::after {
+    background: url('../../images/icon-view.svg') center / 3rem no-repeat;
+  }
+
+  &:hover::before,
+  &:hover::after,
+  &:focus-visible::before,
+  &:focus-visible::after {
+    opacity: 1;
+  }
+}
+
+// Title and creator name share the hover colour; focus matches hover
+.card__title a,
+.card__creator a {
+  &:hover,
+  &:focus-visible {
+    color: $cyan-400;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .card__media::before,
+  .card__media::after,
+  .card__title a,
+  .card__creator a {
+    transition-property: opacity, color;
+    transition-duration: 0.2s;
+    transition-timing-function: ease-out;
+  }
 }
 
 .card__divider {
