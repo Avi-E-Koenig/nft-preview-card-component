@@ -13,6 +13,7 @@
 }
 
 .card__media {
+  display: block; // already blockified as a flex item; explicit so the overlay never depends on the parent
   position: relative;
   border-radius: $radius-s;
   overflow: hidden;
