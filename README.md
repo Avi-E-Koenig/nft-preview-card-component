@@ -14,6 +14,7 @@ This is a solution to the [NFT preview card component challenge on Frontend Ment
   - [How the CSS is organised: CUBE CSS](#how-the-css-is-organised-cube-css)
   - [Decisions the design left open](#decisions-the-design-left-open)
   - [What I learned](#what-i-learned)
+  - [What tripped me up](#what-tripped-me-up)
   - [Checks](#checks)
   - [Continued development](#continued-development)
   - [AI Collaboration](#ai-collaboration)
@@ -38,7 +39,7 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: _added after submitting_
+- Solution URL: [My Frontend Mentor solutions](https://www.frontendmentor.io/profile/Avi-E-Koenig?tab=solutions)
 - Repository URL: [github.com/Avi-E-Koenig/nft-preview-card-component](https://github.com/Avi-E-Koenig/nft-preview-card-component)
 - Live Site URL: [avi-e-koenig.github.io/nft-preview-card-component](https://avi-e-koenig.github.io/nft-preview-card-component/)
 
@@ -102,6 +103,12 @@ The HTML groups classes with CUBE's bracket notation, e.g. `class="[ card ] [ st
 **Most of the card needs no block styles.** With the font, colours and text sizes in global styles and spacing in composition, the `card` block only holds what is specific to this card: its surface, the image overlay, the divider and the avatar. The title, description, price row and creator row get their look from global styles, composition and utilities. In BEM, each of those would have needed its own class and rules.
 
 **Utility order matters.** A utility only overrides a composition default because it loads later with the same specificity. Keeping the `@use` order equal to the CUBE layer order makes that explicit.
+
+### What tripped me up
+
+- **The focus ring sat on the word "of".** Around the creator link the ring touched "Creation of". The real cause was spacing: a plain word space is about 4px, while Figma has 8px between the two texts. A small margin on the link fixed the gap and the ring together.
+- **The hover overlay faded the icon too.** One element with 50% opacity would also fade the eye icon, so the cyan layer and the icon are separate pseudo-elements.
+- **Validators flag CUBE's brackets.** html-validate reports `[` and `]` as duplicate classes. I kept the notation because it shows the layers at a glance, and turned that one rule off in my local check.
 
 ### Checks
 
