@@ -39,7 +39,7 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [My Frontend Mentor solutions](https://www.frontendmentor.io/profile/Avi-E-Koenig?tab=solutions)
+- Solution URL: [NFT preview card on Frontend Mentor](https://www.frontendmentor.io/solutions/nft-preview-card-with-cube-css-sass-and-keyboard-matched-hovers-2Cs9xF6XU7)
 - Repository URL: [github.com/Avi-E-Koenig/nft-preview-card-component](https://github.com/Avi-E-Koenig/nft-preview-card-component)
 - Live Site URL: [avi-e-koenig.github.io/nft-preview-card-component](https://avi-e-koenig.github.io/nft-preview-card-component/)
 
